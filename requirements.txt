@@ -1,0 +1,4 @@
+groq
+mem0ai
+huggingface
+mem0ai[nlp]
